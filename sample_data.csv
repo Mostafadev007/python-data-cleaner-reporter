@@ -1,0 +1,9 @@
+Order ID,Customer Name,Email,Order Date,Amount,Status
+ORD-1001,  Alice Johnson ,ALICE@example.com,2026-10-01,"$1,250.00",Completed
+ORD-1002,Bob Smith,bob.smith@example.com,10/02/2026,840.50,Completed
+ORD-1002,Bob Smith,bob.smith@example.com,10/02/2026,840.50,Completed
+ORD-1003,Clara Lee,clara.lee@example.com,2026/10/03,"$2,100",Pending
+ORD-1004,David Kim,invalid-email,2026-10-04,450.00,Completed
+ORD-1005,  ,emma@example.com,not-a-date,-120.00,Refunded
+ORD-1006,Omar Hassan,OMAR.H@example.com,Oct 5 2026,995 USD,Completed
+ORD-1007,Nadia Mansour,nadia@example.com,2026-10-06,"$1,720.25",Completed
